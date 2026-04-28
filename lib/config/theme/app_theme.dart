@@ -75,8 +75,8 @@ BottomSheetThemeData _bottomSheetTheme() {
   );
 }
 
-TabBarTheme _tabBarTheme() {
-  return TabBarTheme(
+TabBarThemeData _tabBarTheme() {
+  return TabBarThemeData(
     unselectedLabelColor: AppColors.grayRegular,
     indicatorSize: TabBarIndicatorSize.tab,
     labelColor: AppColors.black,

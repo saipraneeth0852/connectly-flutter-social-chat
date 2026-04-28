@@ -7,12 +7,11 @@ import 'package:timeago/timeago.dart' as timeago;
 import 'app.dart';
 import 'core/error/crashlytics.dart';
 import 'core/shared/bloc_observer.dart';
-import 'core/utils/firebase_options.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  await Firebase.initializeApp();
 
   Bloc.observer = AppBlocObserver();
 
